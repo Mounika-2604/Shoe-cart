@@ -1,0 +1,157 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f2f4f8;
+}
+
+.cart{
+    position:fixed;
+    top:20px;
+    right:20px;
+    font-size:22px;
+}
+
+.pc{
+    width:400px;
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+.color{
+    text-align:center;
+}
+
+.rad{
+    margin-top:10px;
+}
+
+.rad input{
+    display:none;
+}
+
+.rad label{
+    width:25px;
+    height:25px;
+    border-radius:50%;
+    display:inline-block;
+    cursor:pointer;
+    margin:8px;
+}
+
+.pink{
+    background:#d946ef;
+}
+
+.green{
+    background:#22c55e;
+}
+
+.blue{
+    background:#2563eb;
+}
+
+.pic{
+    display:flex;
+    justify-content:center;
+    margin:20px 0;
+}
+
+.pic img{
+    width:250px;
+    transition:.3s;
+}
+
+.pic img:hover{
+    transform:scale(1.05);
+}
+
+.name{
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+}
+
+#heart{
+    border:none;
+    background:none;
+    font-size:25px;
+    cursor:pointer;
+}
+
+#selected-size{
+    text-align:center;
+    margin:10px;
+}
+
+.sizes{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:10px;
+}
+
+.shoe-size,
+.qty-btn{
+    padding:8px 12px;
+    margin:5px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#93c5fd;
+}
+
+.active{
+    background:black;
+    color:white;
+}
+
+#co{
+    font-size:20px;
+    margin:0 10px;
+}
+
+#cost{
+    text-align:center;
+    font-size:24px;
+    color:green;
+}
+
+#total{
+    text-align:center;
+    margin-top:10px;
+    font-size:20px;
+}
+
+#msg{
+    text-align:center;
+    color:green;
+    height:25px;
+    margin-top:10px;
+}
+
+#bt{
+    width:100%;
+    margin-top:15px;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+#bt:hover{
+    transform:scale(1.03);
+}

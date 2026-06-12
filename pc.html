@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoe Store</title>
+    <link rel="stylesheet" href="pc.css">
+</head>
+<body>
+
+    <h3 class="cart">
+        🛒 Cart : <span id="nu">0</span>
+    </h3>
+
+    <div class="pc">
+
+        <div class="color">
+            <h2>Choose Color</h2>
+
+            <div class="rad">
+                <input type="radio" id="pink" name="color" checked>
+                <label for="pink" class="pink"></label>
+
+                <input type="radio" id="green" name="color">
+                <label for="green" class="green"></label>
+
+                <input type="radio" id="blue" name="color">
+                <label for="blue" class="blue"></label>
+            </div>
+        </div>
+
+        <div class="pic">
+            <img src="pink.jpg" id="shoe" alt="">
+        </div>
+
+        <div class="name">
+            Running Shoe
+            <button id="heart">🤍</button>
+        </div>
+
+        <p id="selected-size">
+            Selected Size : 7
+        </p>
+
+        <div class="sizes">
+
+            <button class="shoe-size active">
+                7
+            </button>
+
+            <button class="shoe-size">
+                8
+            </button>
+
+            <button class="shoe-size">
+                9
+            </button>
+
+            <button class="shoe-size">
+                10
+            </button>
+
+        </div>
+
+        <div class="sizes">
+
+            <button id="min" class="qty-btn">
+                -
+            </button>
+
+            <span id="co">
+                1
+            </span>
+
+            <button id="pl" class="qty-btn">
+                +
+            </button>`
+
+        </div>
+
+        <p id="cost">
+            $499
+        </p>
+
+        <p id="total">
+            Total : $499
+        </p>
+
+        <p id="msg"></p>
+
+        <button id="bt" onclick="btn()">
+            Add To Cart
+        </button>
+
+    </div>
+
+    <script src="pc.js"></script>
+
+</body>
+</html>
